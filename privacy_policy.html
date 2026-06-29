@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – MyLandArea App</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #f9f9f9;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+      background: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 3px solid #1b5e20;
+      padding-bottom: 24px;
+      margin-bottom: 36px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1b5e20;
+    }
+
+    header p {
+      margin-top: 6px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1b5e20;
+      margin: 36px 0 10px;
+    }
+
+    p { margin-bottom: 12px; }
+
+    ul {
+      margin: 8px 0 12px 20px;
+    }
+
+    ul li { margin-bottom: 6px; }
+
+    a { color: #1b5e20; }
+
+    .highlight-box {
+      background: #e8f5e9;
+      border-left: 4px solid #2e7d32;
+      border-radius: 4px;
+      padding: 14px 18px;
+      margin: 20px 0;
+      font-size: 15px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 14px;
+    }
+
+    th {
+      background: #1b5e20;
+      color: #fff;
+      text-align: left;
+      padding: 10px 14px;
+    }
+
+    td {
+      padding: 9px 14px;
+      border-bottom: 1px solid #e0e0e0;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td { background: #f5f5f5; }
+
+    footer {
+      margin-top: 48px;
+      border-top: 1px solid #e0e0e0;
+      padding-top: 20px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>
+      <strong>App:</strong> MyLandArea – GPS Area Calculator<br />
+      <strong>Package:</strong> com.landmeasurement.land_measurement<br />
+      <strong>Last updated:</strong> 27 June 2026
+    </p>
+  </header>
+
+  <div class="highlight-box">
+    <strong>Summary:</strong> This app does not collect, transmit, or sell any
+    personal information. Your land measurements are stored only on your device.
+    The only data shared with third parties is through Google AdMob (ads) and
+    Mapbox (map tiles), both described below.
+  </div>
+
+  <!-- 1 -->
+  <h2>1. Who We Are</h2>
+  <p>
+    MyLandArea is developed and maintained by
+    <strong>Mahesh Kadthuri</strong> ("we", "us", "our").
+    If you have any questions about this policy, contact us at
+    <a href="mailto:maheshkadthuri@gmail.com">maheshkadthuri@gmail.com</a>.
+  </p>
+
+  <!-- 2 -->
+  <h2>2. What Data the App Uses</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Data type</th>
+        <th>Why it's used</th>
+        <th>Stored where</th>
+        <th>Shared with</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Precise location (GPS)</strong></td>
+        <td>To measure land boundaries while you walk</td>
+        <td>Device only</td>
+        <td>Nobody</td>
+      </tr>
+      <tr>
+        <td><strong>Saved land measurements</strong></td>
+        <td>To let you view and export past measurements</td>
+        <td>Device only (Hive local database)</td>
+        <td>Nobody</td>
+      </tr>
+      <tr>
+        <td><strong>Optional land photo</strong></td>
+        <td>Attached to a saved measurement for reference</td>
+        <td>Device only</td>
+        <td>Nobody</td>
+      </tr>
+      <tr>
+        <td><strong>Map tile requests</strong></td>
+        <td>Download satellite / street map images</td>
+        <td>Cached on device</td>
+        <td>Mapbox (tile server)</td>
+      </tr>
+      <tr>
+        <td><strong>Advertising identifiers</strong></td>
+        <td>To show relevant ads</td>
+        <td>Google's servers</td>
+        <td>Google AdMob</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    We do <strong>not</strong> operate any servers of our own. We do
+    <strong>not</strong> collect names, email addresses, phone numbers, or any
+    account information.
+  </p>
+
+  <!-- 3 -->
+  <h2>3. Location Permission</h2>
+  <p>
+    The app requests <strong>precise location</strong>
+    (<code>ACCESS_FINE_LOCATION</code>) solely to record your GPS path while
+    you walk a land boundary or to place a GPS pin at your current position.
+  </p>
+  <p>
+    Location is accessed only while the app is in the foreground and only
+    during an active measurement session. GPS data is stored locally on your
+    device as part of your saved measurement record. It is never transmitted to
+    our servers.
+  </p>
+  <p>
+    You can deny or revoke location permission at any time in your device
+    settings. Without location permission the measurement features will not
+    work, but the app can still display saved measurements.
+  </p>
+
+  <!-- 4 -->
+  <h2>4. Local Storage</h2>
+  <p>
+    All your land measurements (coordinates, area, perimeter, name, notes,
+    survey number, and optional photo) are saved exclusively on your device
+    using an encrypted local database (Hive). This data is never uploaded
+    anywhere by us.
+  </p>
+  <p>
+    Exported files (KML, PDF) are created on your device and shared only when
+    you explicitly press the Share button. We have no access to those files.
+  </p>
+
+  <!-- 5 -->
+  <h2>5. Third-Party Services</h2>
+
+  <h2 style="font-size:16px; color:#333; margin-top:20px;">5a. Google AdMob</h2>
+  <p>
+    This app displays advertisements provided by
+    <strong>Google AdMob</strong>. AdMob may collect and use data including:
+  </p>
+  <ul>
+    <li>Advertising ID (GAID)</li>
+    <li>IP address (used to infer approximate location for ad targeting)</li>
+    <li>Device information (model, OS version)</li>
+    <li>Ad interaction data (impressions, clicks)</li>
+  </ul>
+  <p>
+    This data is governed by
+    <a href="https://policies.google.com/privacy" target="_blank"
+      rel="noopener">Google's Privacy Policy</a>.
+    You can opt out of personalised ads by visiting
+    <strong>Settings → Google → Ads → Opt out of Ads Personalisation</strong>
+    on your Android device.
+  </p>
+
+  <h2 style="font-size:16px; color:#333; margin-top:20px;">5b. Mapbox</h2>
+  <p>
+    Map tiles (satellite imagery, street maps, terrain) are fetched from
+    <strong>Mapbox</strong>. When the map is visible, your device makes
+    standard HTTPS requests to Mapbox tile servers. These requests include
+    your IP address, which Mapbox may log.
+    Mapbox's privacy practices are described at
+    <a href="https://www.mapbox.com/legal/privacy" target="_blank"
+      rel="noopener">mapbox.com/legal/privacy</a>.
+  </p>
+  <p>
+    Map tiles are cached on your device. Once cached, the map works
+    offline without further requests to Mapbox.
+  </p>
+
+  <!-- 6 -->
+  <h2>6. Permissions Summary</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Android permission</th>
+        <th>Reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>ACCESS_FINE_LOCATION</code><br/><code>ACCESS_COARSE_LOCATION</code></td>
+        <td>GPS land boundary measurement</td>
+      </tr>
+      <tr>
+        <td><code>INTERNET</code></td>
+        <td>Download map tiles from Mapbox; serve AdMob ads</td>
+      </tr>
+      <tr>
+        <td><code>ACCESS_NETWORK_STATE</code></td>
+        <td>Check connectivity before tile download</td>
+      </tr>
+      <tr>
+        <td><code>READ_EXTERNAL_STORAGE</code> (API ≤ 32)</td>
+        <td>Pick a photo from gallery to attach to a measurement</td>
+      </tr>
+      <tr>
+        <td><code>WRITE_EXTERNAL_STORAGE</code> (API ≤ 28)</td>
+        <td>Save exported KML / PDF files to Downloads</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 7 -->
+  <h2>7. Children's Privacy</h2>
+  <p>
+    This app is not directed at children under the age of 13. We do not
+    knowingly collect personal information from children. If you are a parent
+    or guardian and believe your child has provided us with personal
+    information, please contact us at
+    <a href="mailto:maheshkadthuri@gmail.com">maheshkadthuri@gmail.com</a>
+    and we will take steps to delete such information.
+  </p>
+
+  <!-- 8 -->
+  <h2>8. Data Retention and Deletion</h2>
+  <p>
+    All measurement data is stored locally on your device and is under your
+    full control. You can delete individual measurements within the app, or
+    uninstall the app to remove all locally stored data.
+  </p>
+  <p>
+    We do not retain any data on external servers. There is no account to
+    delete.
+  </p>
+
+  <!-- 9 -->
+  <h2>9. Security</h2>
+  <p>
+    Your measurement data is stored in a local database on your device,
+    protected by your device's own security (screen lock, encryption).
+    We do not transmit this data, so there is no risk of interception in
+    transit by us.
+  </p>
+
+  <!-- 10 -->
+  <h2>10. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. Changes will be
+    posted on this page with an updated "Last updated" date. We encourage
+    you to review this policy periodically. Continued use of the app after
+    changes constitutes acceptance of the updated policy.
+  </p>
+
+  <!-- 11 -->
+  <h2>11. Contact Us</h2>
+  <p>
+    If you have any questions or concerns about this Privacy Policy, please
+    contact:
+  </p>
+  <p>
+    <strong>Mahesh Kadthuri</strong><br />
+    Email: <a href="mailto:maheshkadthuri@gmail.com">maheshkadthuri@gmail.com</a>
+  </p>
+
+  <footer>
+    <p>© 2026 Mahesh Kadthuri · MyLandArea App · All rights reserved.</p>
+    <p style="margin-top:6px;">
+      This policy applies to the Android app
+      <em>MyLandArea – GPS Area Calculator</em>
+      (package: com.landmeasurement.land_measurement).
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
